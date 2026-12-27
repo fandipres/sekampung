@@ -25,6 +25,6 @@ This is a plain static site (HTML, CSS, and JS with no build step). The app only
 
 Part of the data pack is adapted from Wikipedia (CC BY-SA 4.0) and other references. The full list is on the **Sumber data** page and in the `sumber` field of each entry. The content has been changed from the original sources. The final license of this repo has **not been decided yet** (a CC BY-SA derivative means this pack must also be CC BY-SA 4.0). The Plus Jakarta Sans font is under the SIL Open Font License (`assets/fonts/OFL.txt`).
 
-The content has not yet been fully validated by native speakers or traditional elders. To report a correction: preslystudio@gmail.com.
+The content has not yet been fully validated by native speakers or traditional elders. To report a correction: presly.studio@gmail.com.
 
 Part of [Presly Studio](https://www.fandipres.my.id).
